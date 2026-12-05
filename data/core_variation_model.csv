@@ -1,0 +1,9 @@
+Component,Model,Parameter
+"Bow (along t), lean (along s)",cantilever shape ξ²(3 − ξ)/2 over the span ξ,standard deviation at the tip 0.12 mm and 0.08 mm
+Twist about the stacking line,same shape,standard deviation 0.2° at the tip
+Waviness along t,"stationary Gaussian random field, squared exponential covariance","σ = 0.03 mm, correlation length 15 mm"
+Thickness,Gaussian random field as normal offset,"σ = 0.02 mm, correlation length 10 mm"
+Leading-edge erosion,"band of width 2.5 mm, growing with ξ²",depth up to 0.12 mm at the tip
+Sampling,Latin hypercube of the mode amplitudes,"10 cores, truncated at ±2.5σ"
+Constraints,"root block nominal (locating frame), cut face on the nominal plane",local deviations faded in over 4 mm above the airfoil root
+Resulting deviation,on the blade,"0.03–0.11 mm RMS, at most 0.36 mm"
