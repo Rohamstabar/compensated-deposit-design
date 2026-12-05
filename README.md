@@ -31,4 +31,4 @@ Lengths are in mm. *J* is the RMS of the deviation magnitude |**d**| from the ta
 
 ## Availability
 
-The process simulations use the proprietary RD&T solver, and the blade geometry is confidential, so meshes and deviation fields are not included.
+The process simulations use the proprietary RD&T solver, and the blade geometry cannot be shared, so meshes and deviation fields are not included.
